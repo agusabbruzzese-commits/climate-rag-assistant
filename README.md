@@ -8,8 +8,7 @@ Users can upload PDF reports, index their content, and ask questions through a c
 
 The system retrieves relevant document passages and generates answers grounded in the retrieved context.
 
-![Uploading Captura de pantalla 2026-12-29 a la(s) 3.56.07 p. m..png…]()
-
+![Climate RAG Assistant](assets/app-screenshot.png)
 
 ## Architecture
 
